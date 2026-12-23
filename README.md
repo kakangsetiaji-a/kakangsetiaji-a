@@ -4,8 +4,8 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24&height=180&section=header&text=Junior%20Software%20Engineer&fontSize=38&animation=fadeIn" width="100%" />
 
-# 🎓 Hi, I'm Limzen
-### Aspiring Software Engineer · Computer Science Graduate / Student
+# 🎓 Hi, I'm Dyral setiawan
+### network engineering · Cyber security
 
 <p align="center">
   <img src="https://img.shields.io/badge/STATUS-OPEN_TO_WORK-10b981?style=flat-square&logo=briefcase&logoColor=white" alt="Open to Work" />
