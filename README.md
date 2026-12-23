@@ -10,3 +10,10 @@
 
 </div>
 
+<div align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=kakangsetiaji-a&show_icons=true&theme=tokyonight" alt="Statistik GitHub" />
+  <br />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kakangsetiaji-a&layout=compact&theme=tokyonight" alt="Bahasa Teratas" />
+</div>
+
+
