@@ -1,6 +1,6 @@
 <div align="center">
   <h1>Halo! Saya Kakang 👋</h1>
-  <p><b>Cybersecurity Enthusiast & Web Developer</b> | Member @gdgocwidyatama</p>
+  <p><b>Cybersecurity Enthusiast & Web Developer</b> | </p>
 </div>
 
 ---
