@@ -5,8 +5,6 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=2,12,24&height=180&section=header&text=%20%20&fontSize=38&animation=fadeIn" width="100%" />
 
 # 🎓 Hi, I'm Dyral setiawan
-### network engineering
-
 
 </div>
 
