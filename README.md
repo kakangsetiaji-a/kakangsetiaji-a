@@ -7,13 +7,6 @@
 # 🎓 Hi, I'm Dyral setiawan
 ### network engineering
 
-<
 
 </div>
 
----
-
-
----
-
-<div align="center">
