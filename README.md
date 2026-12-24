@@ -43,5 +43,7 @@
   <!---->
 </div>
 
-<p align="center"><sub>Dyral Setiawan</sub></p>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=500&color=00BFFF&center=true&vCenter=true&width=435&lines=Dyral+Setiawan" alt="Dyral Setiawan" />
+</p>
 
