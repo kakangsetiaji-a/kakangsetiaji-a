@@ -1,166 +1,54 @@
-<div align="center">
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Dyral Setiawan</h1>
 
-<!---->
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
-### Independent Builder · AI Explorer · Cyber Architect
+## 📌 About Me
+- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
 
-<em>✏️ What you built and why it matters.</em>
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <!-- <img src="https://www.gitskins.com/api/section/stats?username=antfu&theme=github-dark&mode=dark" alt="antfu's GitHub Stats" width="49%" /> -->
+  <img src="https://streak-stats.demolab.com/?user=antfu&theme=nightowl&hide_border=true&cache_seconds=86400" alt="antfu's GitHub Streak"  />
+</p>
 
-[![Profile Views](https://komarev.com/ghpvc/?username=antfu&style=flat-square&color=667eea&label=PROFILE+VIEWS)](https://github.com/antfu)
-[![Followers](https://img.shields.io/github/followers/antfu?style=flat-square&color=6477c8&label=FOLLOWERS)](https://github.com/antfu?tab=followers)
-[![Stars](https://img.shields.io/github/stars/antfu?affiliations=OWNER%2CCOLLABORATOR&style=flat-square&color=8b78d6&label=STARS)](https://github.com/antfu?tab=repositories)
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=antfu&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=antfu&theme=github-dark&mode=dark" alt="Anthony Fu's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=antfu&theme=github-dark&mode=dark" alt="antfu's Activity Graph" />
+</p>
 
-<em>✏️ What you built and why it matters.</em>
+## 🛠️ Languages & Tools
 
-</div>
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
 
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
 
-## 01 / Identity brief
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
 
-```text
-ATHENA RAVEN XD
-────────────────────────────────────────────────────────────
-IDENTITY       Independent Builder · AI Explorer
-FOCUS          Android · Web · AI-assisted development
-INTERESTS      Gaming utilities · Creative technology
-APPROACH       Explore → Build → Test → Refine
-PRINCIPLES     Honesty · Curiosity · Accessibility
-STATUS         Learning, building, and sharing in public
-────────────────────────────────────────────────────────────
-```
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
 
-<em>✏️ Say this in your own words.</em>
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
 
-<em>✏️ Say this in your own words.</em>
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
 
----
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Anthony%20Fu" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
-## 02 / What drives the work
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top">
-
-### EXPLORE
-
-<em>✏️ Say this in your own words.</em>
-
-</td>
-<td width="33%" valign="top">
-
-### BUILD
-
-<em>✏️ What you built and why it matters.</em>
-
-</td>
-<td width="33%" valign="top">
-
-### REFINE
-
-<em>✏️ Say this in your own words.</em>
-
-</td>
-</tr>
-</table>
-
----
-
-## 03 / Technical interests
 
 <div align="center">
-
-[![Technology interests](https://skillicons.dev/icons?i=javascript,typescript,python,react,vite,html,css,kotlin,androidstudio,git,github,linux&perline=6)](https://skillicons.dev)
-
+  <!---->
 </div>
 
-<sub><em>✏️ The tools you reach for, in a sentence.</em></sub>
+<p align="center"><sub>Anthony Fu</sub></p>
 
----
-
-## 04 / Selected project
-
-<table width="100%">
-<tr>
-<td width="65%" valign="top">
-
-### 🪶 [RavenXD Optimizer](https://github.com/antfu?tab=repositories)
-
-<em>✏️ Say this in your own words.</em>
-
-**Project areas**
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-- <em>✏️ Say this in your own words.</em>
-
-<em>✏️ Say this in your own words.</em>
-
-</td>
-<td width="35%" valign="middle" align="center">
-
-[![RavenXD repository card](https://www.gitskins.com/api/section/projects?username=antfu&theme=github-dark&mode=dark&repos=antfu%2FRavenXD-Optimizer)](https://github.com/antfu?tab=repositories)
-
-</td>
-</tr>
-</table>
-
----
-
-## 05 / GitHub activity
-
-<div align="center">
-
-<img height="170" src="https://www.gitskins.com/api/section/stats?username=antfu&theme=github-dark&mode=dark" alt="GitHub account statistics" />
-<img height="170" src="https://www.gitskins.com/api/section/stack?username=antfu&theme=github-dark&mode=dark" alt="Languages detected in public repositories" />
-
-<br/>
-
-[![Contribution streak](https://streak-stats.demolab.com?user=antfu&theme=transparent&hide_border=true&ring=849cff&fire=9aabff&currStreakLabel=9aabff&sideLabels=c7d0ed&dates=8792b5)](https://github.com/antfu)
-
-</div>
-
-<sub><em>✏️ Say this in your own words.</em></sub>
-
----
-
-## 06 / Contribution trail
-
-<div align="center">
-
-[![Contribution activity graph](https://www.gitskins.com/api/section/heatmap?username=antfu&theme=github-dark&mode=dark)](https://github.com/antfu)
-
-</div>
-
----
-
-## 07 / Connect
-
-<div align="center">
-
-[![Facebook](https://img.shields.io/badge/Facebook-antfu-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/antfu)
-[![Instagram](https://img.shields.io/badge/Instagram-@athena__raven__xd-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/athena_raven_xd)
-[![Threads](https://img.shields.io/badge/Threads-@athena__raven__xd-111111?style=for-the-badge&logo=threads&logoColor=white)](https://www.threads.net/@athena_raven_xd)
-[![Telegram](https://img.shields.io/badge/Telegram-antfu-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/antfu)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Athena%20Prime-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/your-handle)
-[![Email](https://img.shields.io/badge/Email-Contact%20Athena-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:you@example.com)
-
-<br/>
-
-<img src="https://img.shields.io/badge/X-Account%20link%20coming%20soon-202020?style=for-the-badge&logo=x&logoColor=white" alt="X account, link not configured" />
-<img src="https://img.shields.io/badge/WhatsApp-Link%20not%20configured-202020?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp, link not configured" />
-
-</div>
-
----
-
-<div align="center">
-
-### *Beyond the ordinary. Beyond the visible.*
-
-<sub><em>✏️ Say this in your own words.</em></sub>
-
-</div>
-
-<p align="center"><sub>Anthony Fu · <a href="https://www.gitskins.com/readme-generator?template=community-cyber-architect-907g">Cyber Architect</a> template by <a href="https://www.gitskins.com/creators/AthenaRavenXD">@AthenaRavenXD</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
+<p align="center"><sub>Anthony Fu · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/readme-generator">GitSkins</a></sub></p>
