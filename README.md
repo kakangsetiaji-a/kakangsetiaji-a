@@ -31,10 +31,10 @@
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="48" height="48" style="margin: 4px;" />
 </p>
 
-
 > ## OS
 <p align="center">
   <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/kalilinux/kalilinux-original.svg" alt="Kali Linux" width="48" height="48" style="margin: 4px;" />
+  <img src="https://cdn.simpleicons.org/parrotsecurity/15E0ED" alt="Parrot OS" width="48" height="48" style="margin: 4px;" />
 </p>
 
 
